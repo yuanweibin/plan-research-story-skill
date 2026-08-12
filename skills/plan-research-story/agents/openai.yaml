@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文故事与期刊定位"
+  short_description: "规划论文故事、期刊定位，并持续维护 Results 实验方案"
+  default_prompt: "使用 $plan-research-story 帮我梳理论文故事，并根据后续信息持续更新 Results 与实验方案。"
